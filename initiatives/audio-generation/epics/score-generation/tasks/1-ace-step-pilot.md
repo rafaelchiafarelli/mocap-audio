@@ -1,6 +1,6 @@
 # 1. ACE-Step 1.5 pilot
 
-- **Status:** Open
+- **Status:** Done (2026-12-13)
 - **Contract:**
   - In: a pinned ACE-Step 1.5 model version, checked commercial-use weights
     license, Python environment, CUDA 12.8 torch build, neutral prompt, seed and
@@ -43,6 +43,20 @@
   - Seed and settings reproduce the output
   - The output is labeled `prototype`
   - A Windows review path is returned and no review artifact is committed
+- **Gate passed (2026-12-13):**
+  - Docker image built with CUDA 12.8.1, upstream commit
+    `ca1e85fe9430179831e6bc6be790c332190a3866` and the pinned `uv.lock`
+  - RTX 4080 SUPER measured at 16,376 MiB total; 13,070 MiB used during the pilot
+  - Model revision `19671f406d603126926c1b7e2adc169acbcade22` was used; 26 model
+    files were hashed and cache metadata was excluded
+  - Generation completed in 224.735 s
+  - Seed `20261213`, 10 s, 8 inference steps, turbo, one batch
+  - Prototype:
+    `G:\mocap-studio-downloads\review\20261213\20261213_01_ace-step-pilot-prototype.wav`
+  - Run log:
+    `G:\mocap-studio-downloads\review\20261213\20261213_01_ace-step-pilot-notes.json`
+  - WAV SHA256:
+    `37bd820df75d66bf89eb88908b778a209d3ae992773c8540b065d8aa3c99775d`
 - **Tests:**
   - Run the repository's existing relevant checks
   - Validate the run log against a documented local format

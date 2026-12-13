@@ -31,6 +31,7 @@ film-specific direction or approved generated material.
 - `playground/README.md`: local prompt and comparison experiment layout
 - `scratch/README.md`: temporary experiment layout
 - `initiatives/README.md`: active initiative index
+- `generators/ace-step-1.5/`: pinned Docker pilot and run log contract
 
 ## Key facts / gotchas
 
