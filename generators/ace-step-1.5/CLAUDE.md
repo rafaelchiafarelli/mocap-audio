@@ -8,6 +8,7 @@ Pinned Docker pilot for ACE-Step 1.5 score generation.
 
 - `Dockerfile`: CUDA 12.8.1 image, upstream commit and locked Python dependencies
 - `run.sh`: host launcher for models and review paths
+- `run-ui.sh`: host launcher for the official local Gradio UI
 - `run_pilot.py`: model download, REST generation, run log and artifact copy
 
 ## Inputs -> Outputs
