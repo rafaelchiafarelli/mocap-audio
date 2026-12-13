@@ -18,6 +18,15 @@ Run:
 bash generators/ace-step-1.5/run.sh
 ```
 
+Launch the official Gradio UI for manual experiments:
+
+```bash
+bash generators/ace-step-1.5/run-ui.sh
+```
+
+Then open `http://localhost:7860`. The browser UI and all generation remain
+local: Docker uses the NVIDIA GPU on this machine.
+
 Weights are stored outside Git under
 `/mnt/g/mocap-studio-downloads/models/ace-step-1.5/19671f406d603126926c1b7e2adc169acbcade22/`.
 The clip and JSON run log are written to
