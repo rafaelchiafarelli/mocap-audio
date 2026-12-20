@@ -4,6 +4,10 @@ Local-first audio experimentation for the Mocap Studio project.
 
 This repository is part of the project (the Mocap Studio code and agents): reusable audio tools and a local stack for recording, editing, analysis and generation, used by the workhorse's sound stage. It is film-agnostic. Each film's sound decisions, cue maps and briefs live in its film root (e.g. `<film-root>/analysis/work/`), and render outputs from this stack are written for a named film and task, never kept here as film material.
 
+**Status (2026-12-20): parked.** Local ACE-Step generation and its UI work,
+but each change is a new one-shot generation: a small spot of a piece
+cannot be adjusted while the rest stays. Picking this up starts there.
+
 ## Purpose
 
 - keep all audio experiments local and reproducible;
